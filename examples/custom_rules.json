@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "name": "internal_employee_id",
+      "pattern": "\\bEMP-\\d{6}\\b",
+      "category": "pii",
+      "severity": "medium",
+      "group": 0,
+      "description": "Internal employee identifier (EMP-XXXXXX)"
+    }
+  ],
+  "allowlist": [
+    "^10\\.0\\.0\\.1$"
+  ]
+}

@@ -1,0 +1,15 @@
+[2026-11-28T10:01:02Z] INFO  systemd: Health check passed on 127.0.0.1:8080
+[2026-11-28T10:01:15Z] INFO  nginx: 203.0.113.45 - "POST /api/v1/login HTTP/1.1" 200
+[2026-11-28T10:01:28Z] WARN  auth: Failed login attempt for alice.khan@acme-corp.pk from 198.51.100.22
+[2026-11-28T10:01:40Z] DEBUG mail: Skipping sandbox notification to tester@example.com
+[2026-11-28T10:02:03Z] ERROR db: Connection failed for postgres://app_svc:Sup3rS3cretPass!@db-prod:5432/orders
+[2026-11-28T10:02:19Z] DEBUG auth: Retry with password=Winter2026!ChangeMe user_id=4821
+[2026-11-28T10:02:44Z] INFO  gateway: Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzQ4MjEifQ.fakeSigValue123456
+[2026-11-28T10:03:05Z] WARN  s3-sync: Using fallback credential aws_access_key_id=AKIAIOSFODNN7EXAMPLE
+[2026-11-28T10:03:22Z] INFO  billing: Payment request received for card 4111 1111 1111 1111 (order #99142)
+[2026-11-28T10:03:50Z] INFO  kyc: Verified citizen record cnic=35202-1234567-1 status=approved
+[2026-11-28T10:04:11Z] DEBUG api: Outbound webhook signed with api_key="tok_demo_9918273645abc"
+[2026-11-28T10:04:33Z] INFO  worker: Connected to redis cache on 10.24.8.19:6379
+[2026-11-28T10:04:58Z] ERROR tls: Unexpected key header in payload: -----BEGIN RSA PRIVATE KEY-----
+[2026-11-28T10:05:10Z] DEBUG proxy: Forwarding request with Authorization: Bearer customOpaqueToken_9876543210
+[2026-11-28T10:05:25Z] INFO  audit: Scheduled cleanup finished in 142ms (0 errors)
